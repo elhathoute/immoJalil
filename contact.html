@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - ImmoPilot</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="logo-immo-pilot.png" alt="ImmoPilot Logo" class="logo-image">
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Accueil</a></li>
+                        <li><a href="about.html" class="nav-link">À propos</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="real-estate.html" class="nav-link">Immobilier</a></li>
+                        <li><a href="projects.html" class="nav-link">Projets</a></li>
+                        <li><a href="blog.html" class="nav-link">Blog</a></li>
+                        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>0667 44 82 94</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>contact@immo-pilot.ma</span>
+                    </div>
+                </div>
+                
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Discutons de vos projets dès aujourd'hui</h1>
+            <p>Contactez-nous pour un accompagnement personnalisé</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Envoyez-nous un message</h2>
+                    
+                    <!-- Success/Error Messages -->
+                    <div id="form-messages" class="form-messages" style="display: none;">
+                        <div id="success-message" class="success-message">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Votre message a été envoyé avec succès ! Nous vous répondrons dans les plus brefs délais.</span>
+                        </div>
+                        <div id="error-message" class="error-message">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <span>Une erreur s'est produite. Veuillez réessayer ou nous contacter directement.</span>
+                        </div>
+                    </div>
+                    
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom & Prénom *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Objet du projet</label>
+                            <select id="subject" name="subject">
+                                <option value="">Sélectionnez un service</option>
+                                <option value="conseil">Conseil & Stratégie</option>
+                                <option value="gestion">Gestion de projets</option>
+                                <option value="administratif">Suivi administratif & juridique</option>
+                                <option value="coordination">Coordination & Exécution</option>
+                                <option value="immobilier">Immobilier</option>
+                                <option value="syndic">Syndic & Copropriétés</option>
+                                <option value="financement">Financement immobilier</option>
+                                <option value="agent">Agent d'affaires</option>
+                                <option value="negoce">Négoce & Intermédiation</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Décrivez votre projet ou vos besoins..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Nos coordonnées</h2>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Adresse</h3>
+                                <p>Groupe Attakadoum GH 2, 17 Et 2<br>Casablanca, Maroc</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Téléphone</h3>
+                                <p><a href="tel:+212667448294">0667 44 82 94</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Email</h3>
+                                <p><a href="mailto:contact@immo-pilot.ma">contact@immo-pilot.ma</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Horaires</h3>
+                                <p>Lundi - Vendredi: 9h00 - 18h00<br>Samedi: 9h00 - 13h00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Map Placeholder -->
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <i class="fas fa-map"></i>
+                            <p>Localisation à Casablanca</p>
+                            <small>Groupe Attakadoum GH 2, 17 Et 2</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Questions fréquentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Quels types de projets accompagnez-vous ?</h3>
+                    <p>Nous accompagnons tous types de projets : création d'entreprise, investissements immobiliers, gestion de copropriétés, et projets de développement commercial.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Comment se déroule un premier rendez-vous ?</h3>
+                    <p>Le premier rendez-vous est gratuit et dure environ 1h. Nous analysons vos besoins, évaluons la faisabilité de votre projet et vous proposons un plan d'accompagnement personnalisé.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Quels sont vos tarifs ?</h3>
+                    <p>Nos tarifs varient selon la complexité et la durée du projet. Nous proposons des devis personnalisés après analyse de vos besoins spécifiques.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Travaillez-vous dans toute la région de Casablanca ?</h3>
+                    <p>Oui, nous intervenons dans toute la région du Grand Casablanca et pouvons nous déplacer selon les besoins de votre projet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à concrétiser vos ambitions ?</h2>
+                <p>Contactez-nous dès aujourd'hui pour un accompagnement personnalisé et professionnel.</p>
+                <a href="tel:+212667448294" class="cta-button">
+                    <i class="fas fa-phone"></i>
+                    Appelez-nous maintenant
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Logo -->
+                <div class="footer-logo">
+                    <img src="logo-immo-pilot.png" alt="ImmoPilot Logo" class="footer-logo-img">
+                </div>
+                
+                <!-- Navigation -->
+                <div class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="real-estate.html">Immobilier</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>0667 44 82 94</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>contact@immo-pilot.ma</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Groupe Attakadoum GH 2, 17 Et 2<br>Casablanca, Maroc</span>
+                    </div>
+                </div>
+                
+                <!-- Social Media -->
+                <div class="footer-social">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/immo.pilot.ma/" target="_blank" class="social-link">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://www.youtube.com/channel/UC4R-BmvbF8HSv7uE-_PS9Mg" target="_blank" class="social-link">
+                            <i class="fa-brands fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; Copyright 2025 Immo Pilot. Tous droits réservés.</p>
+                <p class="footer-credits">Conçu par <a href="https://www.stayinmedia.ma/" target="_blank">Stayinmedia</a> collab avec <a href="https://elhathoutwobz.github.io/portfolio_2024/" target="_blank">elhathout abdelaziz</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <!-- Contact Form EmailJS Script -->
+    <script>
+        // Initialize EmailJS
+        (function() {
+            emailjs.init("_rKLDG3rTPpLfeeuU"); // Your EmailJS public key
+        })();
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contact-form');
+            const formMessages = document.getElementById('form-messages');
+            const successMessage = document.getElementById('success-message');
+            const errorMessage = document.getElementById('error-message');
+            const submitBtn = document.querySelector('.submit-btn');
+
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Show loading state
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Envoi en cours...';
+                submitBtn.disabled = true;
+                
+                // Hide previous messages
+                formMessages.style.display = 'none';
+                successMessage.style.display = 'none';
+                errorMessage.style.display = 'none';
+
+                // Get form data
+                const formData = new FormData(contactForm);
+                const templateParams = {
+                    from_name: formData.get('name'),
+                    from_email: formData.get('email'),
+                    phone: formData.get('phone'),
+                    subject: formData.get('subject'),
+                    message: formData.get('message'),
+                    to_email: 'contact@immo-pilot.ma'
+                };
+
+                // Send email using EmailJS
+                emailjs.send('service_7gf0gbk', 'template_c8by3tx', templateParams)
+                    .then(function(response) {
+                        console.log('SUCCESS!', response.status, response.text);
+                        
+                        // Show success message
+                        formMessages.style.display = 'block';
+                        successMessage.style.display = 'flex';
+                        
+                        // Reset form
+                        contactForm.reset();
+                        
+                        // Reset button
+                        submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Envoyer le message';
+                        submitBtn.disabled = false;
+                        
+                        // Scroll to message
+                        formMessages.scrollIntoView({ behavior: 'smooth' });
+                        
+                    }, function(error) {
+                        console.log('FAILED...', error);
+                        
+                        // Show error message
+                        formMessages.style.display = 'block';
+                        errorMessage.style.display = 'flex';
+                        
+                        // Reset button
+                        submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Envoyer le message';
+                        submitBtn.disabled = false;
+                        
+                        // Scroll to message
+                        formMessages.scrollIntoView({ behavior: 'smooth' });
+                    });
+            });
+        });
+    </script>
+</body>
+</html>
