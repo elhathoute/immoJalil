@@ -90,6 +90,27 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
+// References scroll functionality
+function scrollReferences(direction) {
+    const referencesGrid = document.getElementById('referencesGrid');
+    if (!referencesGrid) return;
+    
+    const scrollAmount = 380; // Width of one item + gap
+    const currentScroll = referencesGrid.scrollLeft;
+    
+    if (direction === 'left') {
+        referencesGrid.scrollTo({
+            left: currentScroll - scrollAmount,
+            behavior: 'smooth'
+        });
+    } else if (direction === 'right') {
+        referencesGrid.scrollTo({
+            left: currentScroll + scrollAmount,
+            behavior: 'smooth'
+        });
+    }
+}
+
 // Add CSS for animations
 const style = document.createElement('style');
 style.textContent = `
@@ -105,8 +126,9 @@ style.textContent = `
     }
     
     .header.scrolled {
-        background-color: rgba(0, 0, 0, 0.95);
+        background-color: rgba(255, 255, 255, 0.95);
         backdrop-filter: blur(10px);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
     }
     
     @media (max-width: 768px) {
@@ -116,7 +138,7 @@ style.textContent = `
             top: 100%;
             left: 0;
             right: 0;
-            background-color: #000;
+            background-color: #fff;
             padding: 20px;
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
         }
