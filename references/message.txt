@@ -1,0 +1,99 @@
+{
+  "info_buyRequest": {
+    "qty": "300.0000",
+    "options": {
+      "19482": "300",
+      "19483": "None",
+      "19485": "0",
+      "19486": "France",
+      "19487": "10:00 EXPRESS",
+      "19488": "09/10/2025",
+      "19489": "0",
+      "19490": "Commentaire: Tres tres urgent, repro d'un 50/60 BR a dapter en 50 60",
+      "19491": "VCLI1f75033a-ccf0-4e3e-9907-94c7e3593a78"
+    }
+  },
+  "options": [
+    {
+      "label": "Gobelets quantité",
+      "value": "300",
+      "print_value": "300",
+      "option_id": "19482",
+      "option_type": "field",
+      "option_value": "300",
+      "custom_view": false
+    },
+    {
+      "label": "Numéro point relais",
+      "value": "None",
+      "print_value": "None",
+      "option_id": "19483",
+      "option_type": "field",
+      "option_value": "None",
+      "custom_view": false
+    },
+    {
+      "label": "Prix Unitaire",
+      "value": "0",
+      "print_value": "0",
+      "option_id": "19485",
+      "option_type": "field",
+      "option_value": "0",
+      "custom_view": false
+    },
+    {
+      "label": "Pays de livraison",
+      "value": "France",
+      "print_value": "France",
+      "option_id": "19486",
+      "option_type": "field",
+      "option_value": "France",
+      "custom_view": false
+    },
+    {
+      "label": "Mode de livraison",
+      "value": "TNT-10:00 EXPRESS",
+      "print_value": "TNT-10:00 EXPRESS",
+      "option_id": "19487",
+      "option_type": "field",
+      "option_value": "TNT-10:00 EXPRESS",
+      "custom_view": false
+    },
+    {
+      "label": "Date d'expédition",
+      "value": "09/10/2025",
+      "print_value": "09/10/2025",
+      "option_id": "19488",
+      "option_type": "field",
+      "option_value": "09/10/2025",
+      "custom_view": false
+    },
+    {
+      "label": "Option payantes",
+      "value": "0",
+      "print_value": "0",
+      "option_id": "19489",
+      "option_type": "field",
+      "option_value": "0",
+      "custom_view": false
+    },
+    {
+      "label": "Commentaire",
+      "value": "Commentaire: Tres tres urgent, repro d'un 50/60 BR a dapter en 50 60",
+      "print_value": "Commentaire: Tres tres urgent, repro d'un 50/60 BR a dapter en 50 60",
+      "option_id": "19490",
+      "option_type": "field",
+      "option_value": "Commentaire: Tres tres urgent, repro d'un 50/60 BR a dapter en 50 60",
+      "custom_view": false
+    },
+    {
+      "label": "Référence fichiers",
+      "value": "VCLI1f75033a-ccf0-4e3e-9907-94c7e3593a78",
+      "print_value": "VCLI1f75033a-ccf0-4e3e-9907-94c7e3593a78",
+      "option_id": "19491",
+      "option_type": "field",
+      "option_value": "VCLI1f75033a-ccf0-4e3e-9907-94c7e3593a78",
+      "custom_view": false
+    }
+  ]
+}
